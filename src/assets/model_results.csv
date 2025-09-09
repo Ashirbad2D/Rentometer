@@ -1,0 +1,9 @@
+Model,Best Params,MAE,MSE,RMSE,MAPE,R2 Score
+XGBoost,"{'colsample_bytree': 0.7, 'gamma': 0, 'learning_rate': 0.05, 'max_depth': 7, 'n_estimators': 300, 'reg_alpha': 1, 'reg_lambda': 1.5, 'subsample': 0.8}",48243.5078125,5957101056.0,77182.25868682517,0.10813483595848083,0.8718097805976868
+GradientBoosting,"{'learning_rate': 0.05, 'max_depth': 7, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 300, 'subsample': 0.8}",48798.150438031764,6192113028.791585,78689.98048539335,0.1084694677968739,0.8667525593279124
+MLPRegressor,"{'activation': 'relu', 'alpha': 0.01, 'hidden_layer_sizes': (128, 128), 'learning_rate': 'constant', 'solver': 'adam'}",56143.39006329475,7649073611.625407,87458.9824524926,0.12547917353982274,0.8354003750379874
+RandomForest,"{'max_depth': 30, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 300}",55424.26724845359,8285615776.135972,91025.35787425376,0.12448471610029721,0.8217026899494682
+DecisionTree,"{'criterion': 'squared_error', 'max_depth': 10, 'min_samples_leaf': 4, 'min_samples_split': 10}",66522.39412363054,10737617596.141687,103622.47630770887,0.14666576254457508,0.7689383160564381
+Lasso,"{'alpha': 1.0, 'max_iter': 1000, 'selection': 'random'}",88394.28786855418,16521714901.335167,128536.82313382094,0.20600658546214756,0.6444709235957811
+LinearRegression,"{'fit_intercept': True, 'positive': False}",88394.35397549719,16521770591.203287,128537.03976365445,0.20600684719759021,0.6444697252112613
+Ridge,"{'alpha': 10.0, 'solver': 'auto'}",88386.27126305355,16522232789.140522,128538.83766838924,0.20595847273608903,0.6444597792215913
